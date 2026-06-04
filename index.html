@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zildan Neural Field</title>
+    <meta name="description" content="A soft shader-inspired fullstack developer portfolio field by Zildan Surya Permana." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="universe" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav-shell">
+      <a class="brand" href="#universe-section">ZILDAN SURYA</a>
+      <nav aria-label="Main navigation">
+        <a class="active" href="#universe-section">Universe</a>
+        <a href="#artifacts">Artifacts</a>
+        <a href="#intelligence">Intelligence</a>
+        <a href="#transmission">Transmission</a>
+      </nav>
+      <a class="connect" href="#transmission">Connect -></a>
+    </header>
+
+    <main>
+      <section class="hero" id="universe-section">
+        <div class="system-pill"><span></span> ...zildan-os...</div>
+        <h1 class="chrome-title">
+          <span>NEURAL</span>
+          <span>COMMAND</span>
+        </h1>
+        <p class="hero-copy">
+          Fullstack developer environment. Platforms, dashboards, booking systems, and digital
+          infrastructure rendered inside a soft computational field.
+        </p>
+        <div class="hero-actions">
+          <a class="primary" href="#artifacts">INITIALIZE SEQUENCE <span>01</span></a>
+          <a class="secondary" href="#intelligence">VIEW ARCHITECTURE</a>
+        </div>
+
+        <div class="feature-row holo-deck">
+          <article class="feature-card" data-tilt style="--accent:#72f5d1">
+            <small>01</small>
+            <b>Processing</b>
+            <p>High-performance computational structures and resilient backend systems.</p>
+            <i></i>
+          </article>
+          <article class="feature-card raised" data-tilt style="--accent:#d9a0ff">
+            <small>02</small>
+            <b>Interface</b>
+            <p>Cinematic frontend development utilizing shader fields and fluid motion physics.</p>
+            <i></i>
+          </article>
+          <article class="feature-card" data-tilt style="--accent:#62b2fe">
+            <small>03</small>
+            <b>Architecture</b>
+            <p>Scalable platform infrastructure designed for deep web protocols.</p>
+            <i></i>
+          </article>
+        </div>
+      </section>
+
+      <section class="robot-lab" id="robot-lab">
+        <div class="robot-title">
+          <span>ROBOT / IOT PATHWAY</span>
+          <h2>Build a robot brain inside a living device lab</h2>
+        </div>
+        <div class="ipad-shell" id="robotIpad">
+          <div class="ipad-camera" aria-hidden="true"></div>
+          <div class="ipad-screen">
+            <div class="lab-grid" aria-hidden="true"></div>
+            <div class="robot-viewport">
+              <div class="bot-3d" aria-label="Modern 3D robot illustration">
+                <div class="bot-head">
+                  <span class="bot-eye"></span>
+                  <span class="bot-eye"></span>
+                  <i></i>
+                </div>
+                <div class="bot-neck"></div>
+                <div class="bot-body">
+                  <span class="bot-core"></span>
+                  <i class="bot-chip chip-a"></i>
+                  <i class="bot-chip chip-b"></i>
+                </div>
+                <div class="bot-arm left"></div>
+                <div class="bot-arm right"></div>
+                <div class="bot-base"></div>
+              </div>
+            </div>
+            <div class="robot-panel">
+              <span>NEW TAB: ROBOTICS STARTER</span>
+              <h3>From sensor input to smart movement</h3>
+              <p>
+                Mulai dari mikrokontroler, sensor, aktuator, lalu hubungkan ke dashboard kecil
+                supaya robot bisa membaca kondisi dunia dan memberi respon otomatis.
+              </p>
+              <div class="robot-steps">
+                <article><b>01</b><strong>Brain</strong><small>Arduino, ESP32, or Raspberry Pi</small></article>
+                <article><b>02</b><strong>Senses</strong><small>Ultrasonic, camera, IMU, temperature</small></article>
+                <article><b>03</b><strong>Motion</strong><small>Servo, motor driver, relay, actuator</small></article>
+                <article><b>04</b><strong>Cloud</strong><small>MQTT, API, realtime monitoring</small></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="velocity-showcase" id="velocity-showcase">
+        <div class="section-head">
+          <span>BUILD INSPIRATION FEED</span>
+          <h2>Ideas moving with your scroll velocity</h2>
+        </div>
+        <div class="velocity-stack" id="velocityStack" aria-label="Moving robotics and portfolio inspiration gallery">
+          <div class="velocity-row" data-speed="1"></div>
+          <div class="velocity-row reverse" data-speed="-1"></div>
+          <div class="velocity-text" data-speed="1">
+            <span>ROBOTICS</span><span>IOT DASHBOARD</span><span>SMART SENSOR</span><span>ESP32</span><span>REALTIME API</span><span>CONTROL PANEL</span>
+            <span>ROBOTICS</span><span>IOT DASHBOARD</span><span>SMART SENSOR</span><span>ESP32</span><span>REALTIME API</span><span>CONTROL PANEL</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section artifacts" id="artifacts">
+        <div class="section-head">
+          <span>ARTIFACT SYSTEMS</span>
+          <h2>Feature systems in continuous orbit</h2>
+        </div>
+        <div class="feature-carousel" id="featureCarousel" aria-label="Feature carousel">
+          <div class="feature-carousel__rail" id="featureRail"></div>
+          <div class="feature-carousel__stage" id="featureStage"></div>
+        </div>
+      </section>
+
+      <section class="section intelligence" id="intelligence">
+        <div class="section-head">
+          <span>INTELLIGENCE MATRIX</span>
+          <h2>Technologies suspended in low light</h2>
+        </div>
+        <div class="matrix" id="techMatrix" data-scene>
+          <div class="matrix-core" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="tech-node">React</span><span class="tech-node">Next.js</span><span class="tech-node">Laravel</span><span class="tech-node">Node.js</span>
+          <span class="tech-node">TypeScript</span><span class="tech-node">Three.js</span><span class="tech-node">GSAP</span><span class="tech-node">MySQL</span>
+        </div>
+      </section>
+
+      <section class="section transmission" id="transmission">
+        <div class="terminal" data-scene>
+          <span>TRANSMISSION</span>
+          <h2>Open communication channel</h2>
+          <div>
+            <a href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="mailto:hello@zildan.dev">Email</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 ZILDAN SURYA PERMANA. DATA_ENCRYPTED.</p>
+      <nav><a>Deep Web</a><a>Neural Link</a><a>Protocol</a></nav>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
